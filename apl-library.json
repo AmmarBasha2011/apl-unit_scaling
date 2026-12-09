@@ -1,20 +1,20 @@
 {
-  "name": "unit_scaling",
-  "package": "unit-scaling",
-  "version": "1.0.0",
-  "title": "مكتبة unit_scaling — مكتبة unit_scaling للغة APL للغة APL",
-  "description": "مكتبة unit_scaling للغة APL. كلمات عربية للغة APL تلف حزمة unit_scaling.",
-  "entry": "unit_scaling_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unit-scaling"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unit_scaling"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unit_scaling"
+ "name": "unit_scaling",
+ "package": "unit-scaling",
+ "version": "1.0.0",
+ "title": "مكتبة unit_scaling للغة APL",
+ "description": "مكتبة unit_scaling للغة APL. كلمات عربية للغة APL تلف حزمة unit_scaling.",
+ "entry": "unit_scaling_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unit-scaling"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unit_scaling"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unit_scaling"
 }
